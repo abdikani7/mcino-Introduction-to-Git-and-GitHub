@@ -4,6 +4,8 @@
 
 A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 
+Reverted typo fix.
+
 ```
 Input:
    p, principal amount
